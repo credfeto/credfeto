@@ -14,6 +14,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Added
 ### Fixed
 - Fixed YAML linting errors in build.yml and updated action versions to specific release tags
+- Set persist-credentials on checkout steps and fix zizmor findings
 ### Changed
 ### Deprecated
 ### Removed
