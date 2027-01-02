@@ -4,7 +4,7 @@ import os
 import pathlib
 import re
 
-from python_graphql_client import GraphqlClient
+from python_graphql_client import GraphqlClient  # pylint: disable=import-error
 
 ROOT = pathlib.Path(__file__).parent.resolve()
 CLIENT = GraphqlClient(endpoint="https://api.github.com/graphql")
